@@ -224,3 +224,18 @@ AI 可以聚类错误、解释时间线、提出假设、推荐预注册动作�
 `main` 分支受保护：合并前必须通过 CI（Schema 校验、静态检查、依赖审查、敏感扫描、构建 + 测试 + javadoc）。依赖升级由 Dependabot 每周自动提 PR，同样走此门禁。
 
 本项目采用 **GPL-3.0-or-later**（[LICENSE](LICENSE)），贡献无需签署 CLA，也不转移版权；所有源文件带 SPDX 头。不混入来源不明或许可证不兼容的代码；依赖许可证清单见 [`docs/architecture.md`](docs/architecture.md)。
+
+---
+
+## 🌌 星穹旅驿全家桶 / Chaos Survival Project
+
+> 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 出品。探索我们的全部开源项目：
+
+- 🌐 **官方网站**：https://chaossurvivalproject.github.io/
+- ⭐ **GitHub 组织 / 源码与反馈**：https://github.com/ChaosSurvivalProject
+- 📦 **Modrinth 下载（24 项目）**：https://modrinth.com/organization/chaossurvivalproject
+- 📖 **MC百科词条**：https://www.mcmod.cn/
+
+遇到问题或有功能建议？请到本仓库的 [Issues](https://github.com/ChaosSurvivalProject/sky-resource-guard/issues) 反馈 —— 星穹旅驿团队倾力维护。
+
+*星穹旅驿出品 · 开源免费 · 欢迎 Star ⭐*
